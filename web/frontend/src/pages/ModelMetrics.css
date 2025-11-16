@@ -1,0 +1,117 @@
+.metrics-page {
+  animation: fadeIn 0.3s ease;
+}
+
+.metric-details {
+  padding: 12px 0;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.metric-row:last-child {
+  border-bottom: none;
+}
+
+.metric-label {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.metric-value {
+  color: #3498db;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.confusion-title {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #7f8c8d;
+  margin: 16px 0 8px 0;
+  font-weight: 600;
+}
+
+.confusion-matrix {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.matrix-cell {
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  color: white;
+  font-weight: 600;
+}
+
+.matrix-cell.tp {
+  background-color: #27ae60;
+}
+
+.matrix-cell.fp {
+  background-color: #e74c3c;
+}
+
+.matrix-cell.tn {
+  background-color: #95a5a6;
+}
+
+.matrix-cell.fn {
+  background-color: #f39c12;
+}
+
+.matrix-label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  opacity: 0.9;
+  margin-bottom: 4px;
+}
+
+.matrix-value {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.metric-description {
+  font-size: 12px;
+  color: #7f8c8d;
+  background-color: #f8f9fa;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+.metric-description p {
+  margin: 4px 0;
+}
+
+.metric-description strong {
+  color: #2c3e50;
+}
+
+.info-section {
+  color: #2c3e50;
+  line-height: 1.8;
+}
+
+.info-section ul {
+  margin: 12px 0;
+  padding-left: 24px;
+}
+
+.info-section li {
+  margin: 8px 0;
+}
+
+.info-section strong {
+  color: #1a1a1a;
+}

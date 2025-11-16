@@ -1,0 +1,4 @@
+label,accuracy,tn,fp,fn,tp
+HighStressFlag,0.9473684210526315,17.0,0.0,1.0,1.0
+LowConfidenceFlag,,,,,
+LowHappinessFlag,,,,,
